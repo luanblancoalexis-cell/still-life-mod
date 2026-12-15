@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "stilllife",
+  "version": "${version}",
+  "name": "Still Life Player",
+  "description": "Una estatua que solo se mueve cuando no la miras.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stilllife.StillLifeMod"],
+    "client": ["com.stilllife.client.StillLifeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
